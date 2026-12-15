@@ -6,7 +6,6 @@ selenium
 stanza
 textdescriptives
 transformers
-numpy
-scipy
-statsmodels
 openpyxl
+torch
+scikit-learn
